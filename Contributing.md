@@ -9,3 +9,5 @@ Please preserve reported failures and regressions instead of highlighting only i
 **Identity:** Gustave · Abstract Mechanisms. This is a working English-language research wiki, not a journal or a claim of institutional endorsement.
 
 **Back:** [[Home]]
+
+Software integration rights are governed by the relevant project's current licences and provenance, not by participation in this research wiki. Do not submit confidential future architecture or core-collaborator discussions. See [[Governance-and-Rights]].

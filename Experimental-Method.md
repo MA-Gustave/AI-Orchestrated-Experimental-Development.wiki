@@ -22,6 +22,6 @@ The publicly documented E00–E14 configurations were **fixed hypotheses selecte
 
 The historical results use hardware-specific native execution, not general-purpose proof that this development approach is more productive than conventional engineering.
 
-**Primary sources:** [Pattern library](https://github.com/MA-Gustave/RVV-VLA-Lab/blob/main/experiments/PATTERN_LIBRARY.md) · [Methodology](https://github.com/MA-Gustave/RVV-VLA-Lab/blob/main/docs/METHODOLOGY.md) · [Public Method document](https://github.com/MA-Gustave/AI-Orchestrated-Experimental-Development/blob/main/docs/PUBLIC_METHOD.md).
+**Primary sources:** [Pattern library](https://github.com/MA-Gustave/VLA-MethodLab/blob/main/experiments/PATTERN_LIBRARY.md) · [Methodology](https://github.com/MA-Gustave/VLA-MethodLab/blob/main/docs/METHODOLOGY.md) · [Public Method document](https://github.com/MA-Gustave/AI-Orchestrated-Experimental-Development/blob/main/docs/PUBLIC_METHOD.md).
 
 **Continue:** [[Pattern-Library]] · [[RVV-VLA-Case-Study]]

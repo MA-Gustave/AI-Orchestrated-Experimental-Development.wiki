@@ -1,11 +1,11 @@
-<img src="https://raw.githubusercontent.com/wiki/MA-Gustave/AI-Orchestrated-Experimental-Development/images/abstract-mechanisms-mark.png" alt="Abstract Mechanisms logo" width="48" />
+<img src="https://raw.githubusercontent.com/MA-Gustave/AI-Orchestrated-Experimental-Development/main/assets/abstract-mechanisms-mark.svg" alt="Abstract Mechanisms logo" width="48" />
 
 # AI-Orchestrated Experimental Development
 
 **A research project by Gustave · Abstract Mechanisms**  
 *Ideas made operational.*
 
-This wiki accompanies a research paper on the shift of human effort toward higher levels of abstraction when implementation and experimentation are partially automated. Its case study is [RVV-VLA-Lab](https://github.com/MA-Gustave/RVV-VLA-Lab), a RISC-V Vector JSON parsing research environment.
+This wiki accompanies a research paper on the shift of human effort toward higher levels of abstraction when implementation and experimentation are partially automated. Its case study is [VLA-MethodLab](https://github.com/MA-Gustave/VLA-MethodLab), the experimental method and validation environment; the related implementation is [VectorPath-RVV](https://github.com/MA-Gustave/VectorPath-RVV).
 
 The central question is not simply whether a parser ran faster. It is **how an operator can organize technical research through AI-assisted pattern formulation, candidate generation, native measurement, and evidence-driven revision**.
 
@@ -19,10 +19,13 @@ The central question is not simply whether a parser ran faster. It is **how an o
 | [[RVV-VLA-Case-Study]] | The reported native measurements and their limitations |
 | [[JSON-Workload-Metadata]] | A forward-looking, falsifiable architecture proposal |
 | [[Reading-List]] | Selected academic literature with persistent links |
+| [[Governance-and-Rights]] | AI contribution policy, independent software licensing and nonpublic future direction |
 
 ## Read the manuscript
 
 [Working academic manuscript](https://github.com/MA-Gustave/AI-Orchestrated-Experimental-Development/blob/main/manuscript/ARTICLE_EN.md) · [[Publication-and-Citation]] · [Source repository](https://github.com/MA-Gustave/AI-Orchestrated-Experimental-Development)
+
+> **Project independence.** The laboratory and the optimized engine are separate from upstream simdjson; see [[Governance-and-Rights]]. A potential semantic ecosystem roadmap remains nonpublic.
 
 > **Evidence status.** This is a public working research project, not a peer-reviewed publication. Performance figures are attributed to their source campaigns; they are not universal speed guarantees. The proposed JSON workload metadata has not been validated experimentally.
 

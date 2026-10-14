@@ -6,7 +6,7 @@ This wiki separates an observed project from hypotheses that could be tested pro
 
 **Question:** Does AI-assisted orchestration change how many distinct valid hypotheses an operator can implement and evaluate under a fixed effort budget?
 
-**Needed evidence:** a preregistered, task-matched study measuring elapsed time, operator interventions, valid candidates, correctness failures, cost of inference and compute, and quality of conclusions. RVV-VLA-Lab alone does not answer this question.
+**Needed evidence:** a preregistered, task-matched study measuring elapsed time, operator interventions, valid candidates, correctness failures, cost of inference and compute, and quality of conclusions. VLA-MethodLab alone does not answer this question.
 
 ## RQ2 — Memory and negative evidence
 

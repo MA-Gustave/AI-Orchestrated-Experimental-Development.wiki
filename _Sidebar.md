@@ -13,6 +13,7 @@
 - [[Reading-List]]
 - [[Glossary]]
 - [[Publication-and-Citation]]
+- [[Governance-and-Rights]]
 - [[Contributing]]
 
 ---

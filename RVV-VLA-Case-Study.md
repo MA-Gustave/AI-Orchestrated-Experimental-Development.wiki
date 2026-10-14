@@ -1,10 +1,10 @@
-# RVV-VLA-Lab: descriptive case study
+# VLA-MethodLab: descriptive case study
 
-Primary technical sources: [RVV-VLA-Lab](https://github.com/MA-Gustave/RVV-VLA-Lab) and [Simdjson-rvv-vla](https://github.com/MA-Gustave/Simdjson-rvv-vla). Both build on the upstream simdjson software and preserve its licensing and author attribution.
+Primary technical sources: [VLA-MethodLab](https://github.com/MA-Gustave/VLA-MethodLab) (research method, experiments and evidence) and [VectorPath-RVV](https://github.com/MA-Gustave/VectorPath-RVV) (optimized implementation). VectorPath builds on the upstream simdjson foundation and preserves applicable licences and attributions.
 
 ## Recorded native evidence
 
-The [11 October 2026 stage profile](https://github.com/MA-Gustave/RVV-VLA-Lab/blob/main/docs/results/2026-10-11-stage-profile-8h.md) reports the following **paired geometric-mean throughput ratios** for `E14_packed_disabled` relative to the separately compiled official simdjson v5.0.3 VLS256 baseline:
+The [11 October 2026 stage profile](https://github.com/MA-Gustave/VLA-MethodLab/blob/main/docs/results/2026-10-11-stage-profile-8h.md) reports the following **paired geometric-mean throughput ratios** for `E14_packed_disabled` relative to the separately compiled official simdjson v5.0.3 VLS256 baseline:
 
 | Measurement path | E14 / official VLS256 |
 | --- | ---: |
@@ -14,7 +14,7 @@ The [11 October 2026 stage profile](https://github.com/MA-Gustave/RVV-VLA-Lab/bl
 
 Environment: one native BPI-F3 system, Linux `riscv64`, RVV VLEN=256, GCC 14.2, eight-hour campaign budget. The run contains **6,887 recorded observations** across four compiled configurations and passed its limited correctness gates (169 valid and 24 intentionally invalid JSON inputs).
 
-The earlier [10 October 2026 three-hour exploration](https://github.com/MA-Gustave/RVV-VLA-Lab/blob/main/results/runs/2026-10-10-engine-library-3h/analysis.md) recorded 2,469 measurements across 17 configurations/controls and reports **1.473× DOM** for E14 versus the official baseline. The two ratios come from distinct campaigns and must not be pooled or interpreted as independent replication.
+The earlier [10 October 2026 three-hour exploration](https://github.com/MA-Gustave/VLA-MethodLab/blob/main/results/runs/2026-10-10-engine-library-3h/analysis.md) recorded 2,469 measurements across 17 configurations/controls and reports **1.473× DOM** for E14 versus the official baseline. The two ratios come from distinct campaigns and must not be pooled or interpreted as independent replication.
 
 ## Negative results are essential
 
@@ -30,3 +30,7 @@ For escape-heavy strings, the 8-hour report records **0.417× Stage 1**, a subst
 - These observations demonstrate performance variation across algorithms and workloads, **not causal evidence that AI orchestration delivered the speedup**.
 
 **Continue:** [[Evidence-and-Limitations]] · [[JSON-Workload-Metadata]]
+
+## Independent governance
+
+The simdjson AI contribution policy requires meaningful human review; it does not prohibit every use of AI. The two projects maintain independent governance and separate conditional software-rights notices. See [[Governance-and-Rights]]. A broader semantic-software roadmap is intentionally not disclosed here.

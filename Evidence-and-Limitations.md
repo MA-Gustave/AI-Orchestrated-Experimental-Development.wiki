@@ -21,6 +21,6 @@ The project treats **evidence classification** as part of the research method. N
 
 ## Evidence audit
 
-Use the main project's [Evidence Ledger](https://github.com/MA-Gustave/AI-Orchestrated-Experimental-Development/blob/main/docs/EVIDENCE_LEDGER.md) and the Lab's [methodology](https://github.com/MA-Gustave/RVV-VLA-Lab/blob/main/docs/METHODOLOGY.md). Prefer the underlying raw data and verification scripts when available.
+Use the main project's [Evidence Ledger](https://github.com/MA-Gustave/AI-Orchestrated-Experimental-Development/blob/main/docs/EVIDENCE_LEDGER.md) and the Lab's [methodology](https://github.com/MA-Gustave/VLA-MethodLab/blob/main/docs/METHODOLOGY.md). Prefer the underlying raw data and verification scripts when available.
 
 **Continue:** [[Research-Questions]] · [[Contributing]]

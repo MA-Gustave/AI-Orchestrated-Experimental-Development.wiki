@@ -2,7 +2,7 @@
 
 The experimental artifact is a **library of explicitly named candidate strategies**, not just an optimized binary. It makes the search space inspectable, extensible, and refutable.
 
-The publicly documented campaign includes **15 fixed configurations**, `E00`–`E14`, stored in [experiments/patterns.json](https://github.com/MA-Gustave/RVV-VLA-Lab/blob/main/experiments/patterns.json). Three additional compiled controls used in parts of the comparisons are kept conceptually distinct from those patterns.
+The publicly documented campaign includes **15 fixed configurations**, `E00`–`E14`, stored in [experiments/patterns.json](https://github.com/MA-Gustave/VLA-MethodLab/blob/main/experiments/patterns.json). Three additional compiled controls used in parts of the comparisons are kept conceptually distinct from those patterns.
 
 ## Selected examples
 
@@ -18,7 +18,7 @@ The publicly documented campaign includes **15 fixed configurations**, `E00`–`
 | `E13_stage2_prefetch` | Experimental prefetch hint, not a new Stage 2 algorithm |
 | `E14_packed_disabled` | Test whether disabling packed control/index operations helps |
 
-For exact compiler flags and the remaining candidates, consult the [canonical table](https://github.com/MA-Gustave/RVV-VLA-Lab/blob/main/experiments/PATTERN_LIBRARY.md).
+For exact compiler flags and the remaining candidates, consult the [canonical table](https://github.com/MA-Gustave/VLA-MethodLab/blob/main/experiments/PATTERN_LIBRARY.md).
 
 ## How the library can improve
 
